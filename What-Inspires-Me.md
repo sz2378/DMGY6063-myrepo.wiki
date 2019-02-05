@@ -1,0 +1,5 @@
+#What Inspires Me
+---
+For my music projects, I am inspired by mostly acoustic music. When I write music, I am interested in using acoustic music or electrically amplified instruments instead of electronically synthesized instruments. I am not experienced in visual content, however, so I mostly draw my standards from movies, television shows, and YouTube videos. A lot of YouTube creators are very talented and have a very high standard in video and audio qualities. Some even use 4K or even 8K qualities to make their videos, but I am not sure if that will be related to what we will explore in this class.
+
+I am also trying to read more contemporary novels and short passages, which might give me new perspectives. I like narratives by Japanese novelists such as Higashino Keigo and Murakami Haruki because they have very special techniques in describing minor details that Western authors might look past. 
